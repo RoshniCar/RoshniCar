@@ -1,6 +1,6 @@
 # Hey, I'm Roshni 👋
 
-Software Engineer specializing in Ruby on Rails, PostgreSQL, and cloud infrastructure.
+Software Engineer specializing in Ruby on Rails, PostgreSQL and cloud infrastructure.
 
 ### What I work with
 
